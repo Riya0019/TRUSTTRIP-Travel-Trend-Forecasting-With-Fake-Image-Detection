@@ -1,0 +1,14 @@
+.ipynb_checkpoints/
+__pycache__/
+kaggle.json
+.env
+data/
+custom_data/
+models*/
+*.keras
+*.h5
+*.pt
+*.pth
+*.joblib
+*.npz
+*.zip

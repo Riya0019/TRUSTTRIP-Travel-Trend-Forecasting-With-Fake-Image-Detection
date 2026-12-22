@@ -1,0 +1,6 @@
+generator,test fakes,train fakes removed,"recall, generator seen %","recall, generator unseen %",real kept real (unseen model) %
+cycle_gan,184,691,96.7,81.0,96.3
+ddpm,42,178,76.2,42.9,95.8
+pro_gan,1120,4096,97.1,77.1,97.3
+projected_gan,46,201,84.8,73.9,95.7
+stylegan2,108,434,77.8,39.8,96.8

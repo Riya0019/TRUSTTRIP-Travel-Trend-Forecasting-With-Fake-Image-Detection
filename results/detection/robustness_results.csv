@@ -1,0 +1,7 @@
+change,CLIP acc %,CLIP AUC,Xception acc %,Xception AUC
+none,98.0,0.995,73.0,0.819
+jpeg_q70,88.0,0.944,74.0,0.814
+jpeg_q50,74.0,0.942,75.0,0.805
+half_resolution,96.0,0.994,72.0,0.805
+blur_1.5,90.0,0.978,71.0,0.783
+noise_6,68.0,0.936,73.0,0.823

@@ -1,12 +1,26 @@
-pandas
+# Written for Google Colab
 numpy
+pandas
+scipy
+matplotlib
+pillow
+opencv-python-headless
+scikit-learn==1.6.1
+joblib
+tqdm
+ipywidgets
+
+# Forecasting
 pytrends
-openpyxl
 prophet
 statsmodels
-scikit-learn
-tensorflow
-opencv-python-headless
-pillow
-matplotlib
-kagglehub
+openpyxl
+
+# Detection and localisation
+tensorflow==2.21.0
+keras==3.13.2
+torch
+transformers==5.22.1
+diffusers
+accelerate
+segmentation-models-pytorch

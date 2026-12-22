@@ -1,0 +1,7 @@
+model,accuracy %,95% interval %,balanced acc %,AUC,>= 80%
+"Xception, ArtiFact only",56.0,46-65,56.0,0.544,no
+"Xception, ArtiFact + our photos",74.0,65-82,74.0,0.81,no
+"CLIP + logistic regression, ArtiFact only",52.0,42-62,52.0,0.634,no
+"CLIP + logistic regression, ArtiFact + our photos",98.0,93-99,98.0,0.995,yes
+"Xception, native 224 px patches, ArtiFact + our photos (5b)",85.0,77-91,85.0,0.913,yes
+"CLIP + logistic regression, with degraded copies (6b)",95.0,89-98,95.0,0.994,yes
