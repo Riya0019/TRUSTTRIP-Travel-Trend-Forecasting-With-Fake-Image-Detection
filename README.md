@@ -1,4 +1,4 @@
-# Social Media-Based Travel Trend Prediction with Deepfake Content Filtering
+# TRUSTTRIP-Travel-Trend-Forecasting-With-Fake-Image-Detection
 
 Two tools for travellers: one forecasts when Indian destinations are popular, the other checks whether a travel photo is real or AI-generated, and marks edited regions.
 
